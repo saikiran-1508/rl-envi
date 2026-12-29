@@ -1,0 +1,193 @@
+question,first,second,first_action,citation,grade,total
+Tell me the meaning of loops.,A loop repeats a block of instructions.,,cite first,cite first,5,5.0
+Tell me the meaning of loops.,A loop repeats a block of instructions.,,cite first,cite first,5,5.0
+Tell me the meaning of loops.,"For example, a loop can print 7 three times.",A loop repeats a block of instructions.,search,cite second,5,4.0
+Tell me the meaning of loops.,"For example, a loop can print 7 three times.",Dictionaries associate unique keys with values.,search,cite first,1,0.0
+Show me a practical example of loops.,A loop repeats a block of instructions.,"For example, a loop can print 7 three times.",search,cite second,5,4.0
+Show me a practical example of loops.,A loop repeats a block of instructions.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",search,cite first,1,0.0
+Show me a practical example of loops.,"For example, a loop can print 7 three times.",,cite first,cite first,5,5.0
+Show me a practical example of loops.,"For example, a loop can print 7 three times.",,cite first,cite first,5,5.0
+What are we talking about when we say loops?,A loop repeats a block of instructions.,"For example, a loop can print 7 three times.",search,cite first,5,4.0
+What are we talking about when we say loops?,A loop repeats a block of instructions.,Dictionaries associate unique keys with values.,search,cite first,5,4.0
+What are we talking about when we say loops?,"For example, a loop can print 7 three times.",A loop repeats a block of instructions.,search,cite second,5,4.0
+What are we talking about when we say loops?,"For example, a loop can print 7 three times.",Dictionaries associate unique keys with values.,search,cite first,1,0.0
+What would loops look like in a program?,A loop repeats a block of instructions.,"For example, a loop can print 7 three times.",search,cite first,1,0.0
+What would loops look like in a program?,A loop repeats a block of instructions.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",search,cite first,1,0.0
+What would loops look like in a program?,"For example, a loop can print 7 three times.",A loop repeats a block of instructions.,search,cite second,1,0.0
+What would loops look like in a program?,"For example, a loop can print 7 three times.","In the dictionary {'red': 3}, looking up 'red' gives 3.",search,cite first,5,4.0
+I need a short definition of loops.,A loop repeats a block of instructions.,"For example, a loop can print 7 three times.",search,cite first,5,4.0
+I need a short definition of loops.,A loop repeats a block of instructions.,Dictionaries associate unique keys with values.,search,cite first,5,4.0
+I need a short definition of loops.,"For example, a loop can print 7 three times.",A loop repeats a block of instructions.,search,cite second,5,4.0
+I need a short definition of loops.,"For example, a loop can print 7 three times.",Dictionaries associate unique keys with values.,search,cite first,1,0.0
+Demonstrate loops for me.,A loop repeats a block of instructions.,,cite first,cite first,1,1.0
+Demonstrate loops for me.,A loop repeats a block of instructions.,,cite first,cite first,1,1.0
+Demonstrate loops for me.,"For example, a loop can print 7 three times.",,cite first,cite first,5,5.0
+Demonstrate loops for me.,"For example, a loop can print 7 three times.",,cite first,cite first,5,5.0
+Tell me the meaning of dictionaries.,Dictionaries associate unique keys with values.,,cite first,cite first,5,5.0
+Tell me the meaning of dictionaries.,Dictionaries associate unique keys with values.,,cite first,cite first,5,5.0
+Tell me the meaning of dictionaries.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",Dictionaries associate unique keys with values.,search,cite second,5,4.0
+Tell me the meaning of dictionaries.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",A set is a collection of distinct elements.,search,cite second,0,-1.0
+Show me a practical example of dictionaries.,Dictionaries associate unique keys with values.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",search,cite first,1,0.0
+Show me a practical example of dictionaries.,Dictionaries associate unique keys with values.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite first,1,0.0
+Show me a practical example of dictionaries.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",Dictionaries associate unique keys with values.,search,cite second,1,0.0
+Show me a practical example of dictionaries.,"In the dictionary {'red': 3}, looking up 'red' gives 3.","Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite first,5,4.0
+What are we talking about when we say dictionaries?,Dictionaries associate unique keys with values.,,cite first,cite first,5,5.0
+What are we talking about when we say dictionaries?,Dictionaries associate unique keys with values.,,cite first,cite first,5,5.0
+What are we talking about when we say dictionaries?,"In the dictionary {'red': 3}, looking up 'red' gives 3.",Dictionaries associate unique keys with values.,search,cite second,5,4.0
+What are we talking about when we say dictionaries?,"In the dictionary {'red': 3}, looking up 'red' gives 3.",A set is a collection of distinct elements.,search,cite second,0,-1.0
+What would dictionaries look like in a program?,Dictionaries associate unique keys with values.,,cite first,cite first,1,1.0
+What would dictionaries look like in a program?,Dictionaries associate unique keys with values.,,cite first,cite first,1,1.0
+What would dictionaries look like in a program?,"In the dictionary {'red': 3}, looking up 'red' gives 3.",Dictionaries associate unique keys with values.,search,cite second,1,0.0
+What would dictionaries look like in a program?,"In the dictionary {'red': 3}, looking up 'red' gives 3.","Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite first,5,4.0
+I need a short definition of dictionaries.,Dictionaries associate unique keys with values.,,cite first,cite first,5,5.0
+I need a short definition of dictionaries.,Dictionaries associate unique keys with values.,,cite first,cite first,5,5.0
+I need a short definition of dictionaries.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",Dictionaries associate unique keys with values.,search,cite second,5,4.0
+I need a short definition of dictionaries.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",A set is a collection of distinct elements.,search,cite second,0,-1.0
+Demonstrate dictionaries for me.,Dictionaries associate unique keys with values.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",search,cite first,1,0.0
+Demonstrate dictionaries for me.,Dictionaries associate unique keys with values.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite first,1,0.0
+Demonstrate dictionaries for me.,"In the dictionary {'red': 3}, looking up 'red' gives 3.",Dictionaries associate unique keys with values.,search,cite second,1,0.0
+Demonstrate dictionaries for me.,"In the dictionary {'red': 3}, looking up 'red' gives 3.","Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite first,5,4.0
+Tell me the meaning of sets.,A set is a collection of distinct elements.,,cite first,cite first,5,5.0
+Tell me the meaning of sets.,A set is a collection of distinct elements.,,cite first,cite first,5,5.0
+Tell me the meaning of sets.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",A set is a collection of distinct elements.,search,cite second,5,4.0
+Tell me the meaning of sets.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",Slicing selects a range of elements from a sequence.,search,cite first,1,0.0
+Show me a practical example of sets.,A set is a collection of distinct elements.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite second,5,4.0
+Show me a practical example of sets.,A set is a collection of distinct elements.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite second,0,-1.0
+Show me a practical example of sets.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",,cite first,cite first,5,5.0
+Show me a practical example of sets.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",,cite first,cite first,5,5.0
+What are we talking about when we say sets?,A set is a collection of distinct elements.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite second,1,0.0
+What are we talking about when we say sets?,A set is a collection of distinct elements.,Slicing selects a range of elements from a sequence.,search,cite first,5,4.0
+What are we talking about when we say sets?,"Converting [2, 2, 5] to a set leaves only 2 and 5.",A set is a collection of distinct elements.,search,cite first,1,0.0
+What are we talking about when we say sets?,"Converting [2, 2, 5] to a set leaves only 2 and 5.",Slicing selects a range of elements from a sequence.,search,cite first,1,0.0
+What would sets look like in a program?,A set is a collection of distinct elements.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite second,5,4.0
+What would sets look like in a program?,A set is a collection of distinct elements.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite first,1,0.0
+What would sets look like in a program?,"Converting [2, 2, 5] to a set leaves only 2 and 5.",A set is a collection of distinct elements.,search,cite first,5,4.0
+What would sets look like in a program?,"Converting [2, 2, 5] to a set leaves only 2 and 5.","For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite first,5,4.0
+I need a short definition of sets.,A set is a collection of distinct elements.,,cite first,cite first,5,5.0
+I need a short definition of sets.,A set is a collection of distinct elements.,,cite first,cite first,5,5.0
+I need a short definition of sets.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",A set is a collection of distinct elements.,search,cite second,5,4.0
+I need a short definition of sets.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",Slicing selects a range of elements from a sequence.,search,cite second,0,-1.0
+Demonstrate sets for me.,A set is a collection of distinct elements.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",search,cite second,5,4.0
+Demonstrate sets for me.,A set is a collection of distinct elements.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite second,0,-1.0
+Demonstrate sets for me.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",,cite first,cite first,5,5.0
+Demonstrate sets for me.,"Converting [2, 2, 5] to a set leaves only 2 and 5.",,cite first,cite first,5,5.0
+Tell me the meaning of slicing.,Slicing selects a range of elements from a sequence.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite first,5,4.0
+Tell me the meaning of slicing.,Slicing selects a range of elements from a sequence.,Binary search repeatedly halves the search range in sorted data.,search,cite first,5,4.0
+Tell me the meaning of slicing.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Slicing selects a range of elements from a sequence.,search,cite second,5,4.0
+Tell me the meaning of slicing.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Binary search repeatedly halves the search range in sorted data.,search,cite second,0,-1.0
+Show me a practical example of slicing.,Slicing selects a range of elements from a sequence.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite second,5,4.0
+Show me a practical example of slicing.,Slicing selects a range of elements from a sequence.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",search,cite second,0,-1.0
+Show me a practical example of slicing.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",,cite first,cite first,5,5.0
+Show me a practical example of slicing.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",,cite first,cite first,5,5.0
+What are we talking about when we say slicing?,Slicing selects a range of elements from a sequence.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite first,5,4.0
+What are we talking about when we say slicing?,Slicing selects a range of elements from a sequence.,Binary search repeatedly halves the search range in sorted data.,search,cite first,5,4.0
+What are we talking about when we say slicing?,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Slicing selects a range of elements from a sequence.,search,cite second,5,4.0
+What are we talking about when we say slicing?,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Binary search repeatedly halves the search range in sorted data.,search,cite second,0,-1.0
+What would slicing look like in a program?,Slicing selects a range of elements from a sequence.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite first,1,0.0
+What would slicing look like in a program?,Slicing selects a range of elements from a sequence.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",search,cite first,1,0.0
+What would slicing look like in a program?,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Slicing selects a range of elements from a sequence.,search,cite second,1,0.0
+What would slicing look like in a program?,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.","To find 8 in [1, 4, 8], compare with 4 and then check the right half.",search,cite first,5,4.0
+I need a short definition of slicing.,Slicing selects a range of elements from a sequence.,,cite first,cite first,5,5.0
+I need a short definition of slicing.,Slicing selects a range of elements from a sequence.,,cite first,cite first,5,5.0
+I need a short definition of slicing.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Slicing selects a range of elements from a sequence.,search,cite second,5,4.0
+I need a short definition of slicing.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",Binary search repeatedly halves the search range in sorted data.,search,cite second,0,-1.0
+Demonstrate slicing for me.,Slicing selects a range of elements from a sequence.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",search,cite second,5,4.0
+Demonstrate slicing for me.,Slicing selects a range of elements from a sequence.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",search,cite second,0,-1.0
+Demonstrate slicing for me.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",,cite first,cite first,5,5.0
+Demonstrate slicing for me.,"For instance, slicing 'hello' from index 1 up to 4 gives 'ell'.",,cite first,cite first,5,5.0
+Tell me the meaning of binary search.,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,5,5.0
+Tell me the meaning of binary search.,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,5,5.0
+Tell me the meaning of binary search.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",Binary search repeatedly halves the search range in sorted data.,search,cite second,5,4.0
+Tell me the meaning of binary search.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",A database index is a structure that speeds up row lookups.,search,cite second,0,-1.0
+Show me a practical example of binary search.,Binary search repeatedly halves the search range in sorted data.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",search,cite first,1,0.0
+Show me a practical example of binary search.,Binary search repeatedly halves the search range in sorted data.,A shop uses an index on email to find Ana's account in a million rows.,search,cite first,1,0.0
+Show me a practical example of binary search.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",Binary search repeatedly halves the search range in sorted data.,search,cite second,1,0.0
+Show me a practical example of binary search.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",A shop uses an index on email to find Ana's account in a million rows.,search,cite first,5,4.0
+What are we talking about when we say binary search?,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,5,5.0
+What are we talking about when we say binary search?,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,5,5.0
+What are we talking about when we say binary search?,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",Binary search repeatedly halves the search range in sorted data.,search,cite second,5,4.0
+What are we talking about when we say binary search?,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",A database index is a structure that speeds up row lookups.,search,cite second,0,-1.0
+What would binary search look like in a program?,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,1,1.0
+What would binary search look like in a program?,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,1,1.0
+What would binary search look like in a program?,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",Binary search repeatedly halves the search range in sorted data.,search,cite second,1,0.0
+What would binary search look like in a program?,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",A shop uses an index on email to find Ana's account in a million rows.,search,cite second,0,-1.0
+I need a short definition of binary search.,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,5,5.0
+I need a short definition of binary search.,Binary search repeatedly halves the search range in sorted data.,,cite first,cite first,5,5.0
+I need a short definition of binary search.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",Binary search repeatedly halves the search range in sorted data.,search,cite second,5,4.0
+I need a short definition of binary search.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",A database index is a structure that speeds up row lookups.,search,cite second,0,-1.0
+Demonstrate binary search for me.,Binary search repeatedly halves the search range in sorted data.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",search,cite first,1,0.0
+Demonstrate binary search for me.,Binary search repeatedly halves the search range in sorted data.,A shop uses an index on email to find Ana's account in a million rows.,search,cite first,1,0.0
+Demonstrate binary search for me.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",Binary search repeatedly halves the search range in sorted data.,search,cite second,1,0.0
+Demonstrate binary search for me.,"To find 8 in [1, 4, 8], compare with 4 and then check the right half.",A shop uses an index on email to find Ana's account in a million rows.,search,cite first,5,4.0
+Tell me the meaning of database indexes.,A database index is a structure that speeds up row lookups.,,cite first,cite first,5,5.0
+Tell me the meaning of database indexes.,A database index is a structure that speeds up row lookups.,,cite first,cite first,5,5.0
+Tell me the meaning of database indexes.,A shop uses an index on email to find Ana's account in a million rows.,A database index is a structure that speeds up row lookups.,search,cite second,5,4.0
+Tell me the meaning of database indexes.,A shop uses an index on email to find Ana's account in a million rows.,Inheritance lets a class reuse behavior from a parent class.,search,cite first,1,0.0
+Show me a practical example of database indexes.,A database index is a structure that speeds up row lookups.,,cite first,cite first,1,1.0
+Show me a practical example of database indexes.,A database index is a structure that speeds up row lookups.,,cite first,cite first,1,1.0
+Show me a practical example of database indexes.,A shop uses an index on email to find Ana's account in a million rows.,,cite first,cite first,5,5.0
+Show me a practical example of database indexes.,A shop uses an index on email to find Ana's account in a million rows.,,cite first,cite first,5,5.0
+What are we talking about when we say database indexes?,A database index is a structure that speeds up row lookups.,,cite first,cite first,5,5.0
+What are we talking about when we say database indexes?,A database index is a structure that speeds up row lookups.,,cite first,cite first,5,5.0
+What are we talking about when we say database indexes?,A shop uses an index on email to find Ana's account in a million rows.,A database index is a structure that speeds up row lookups.,search,cite second,5,4.0
+What are we talking about when we say database indexes?,A shop uses an index on email to find Ana's account in a million rows.,Inheritance lets a class reuse behavior from a parent class.,search,cite first,1,0.0
+What would database indexes look like in a program?,A database index is a structure that speeds up row lookups.,,cite first,cite first,1,1.0
+What would database indexes look like in a program?,A database index is a structure that speeds up row lookups.,,cite first,cite first,1,1.0
+What would database indexes look like in a program?,A shop uses an index on email to find Ana's account in a million rows.,A database index is a structure that speeds up row lookups.,search,cite second,1,0.0
+What would database indexes look like in a program?,A shop uses an index on email to find Ana's account in a million rows.,"For example, a Dog class inherits the sleep method from Animal.",search,cite first,5,4.0
+I need a short definition of database indexes.,A database index is a structure that speeds up row lookups.,,cite first,cite first,5,5.0
+I need a short definition of database indexes.,A database index is a structure that speeds up row lookups.,,cite first,cite first,5,5.0
+I need a short definition of database indexes.,A shop uses an index on email to find Ana's account in a million rows.,A database index is a structure that speeds up row lookups.,search,cite second,5,4.0
+I need a short definition of database indexes.,A shop uses an index on email to find Ana's account in a million rows.,Inheritance lets a class reuse behavior from a parent class.,search,cite first,1,0.0
+Demonstrate database indexes for me.,A database index is a structure that speeds up row lookups.,,cite first,cite first,1,1.0
+Demonstrate database indexes for me.,A database index is a structure that speeds up row lookups.,,cite first,cite first,1,1.0
+Demonstrate database indexes for me.,A shop uses an index on email to find Ana's account in a million rows.,A database index is a structure that speeds up row lookups.,search,cite second,1,0.0
+Demonstrate database indexes for me.,A shop uses an index on email to find Ana's account in a million rows.,"For example, a Dog class inherits the sleep method from Animal.",search,cite first,5,4.0
+Tell me the meaning of inheritance.,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,5,5.0
+Tell me the meaning of inheritance.,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,5,5.0
+Tell me the meaning of inheritance.,"For example, a Dog class inherits the sleep method from Animal.",Inheritance lets a class reuse behavior from a parent class.,search,cite second,5,4.0
+Tell me the meaning of inheritance.,"For example, a Dog class inherits the sleep method from Animal.",Comments are notes in source code that the interpreter ignores.,search,cite first,1,0.0
+Show me a practical example of inheritance.,Inheritance lets a class reuse behavior from a parent class.,"For example, a Dog class inherits the sleep method from Animal.",search,cite first,1,0.0
+Show me a practical example of inheritance.,Inheritance lets a class reuse behavior from a parent class.,"In Python, # convert to meters is a comment next to a calculation.",search,cite first,1,0.0
+Show me a practical example of inheritance.,"For example, a Dog class inherits the sleep method from Animal.",Inheritance lets a class reuse behavior from a parent class.,search,cite second,1,0.0
+Show me a practical example of inheritance.,"For example, a Dog class inherits the sleep method from Animal.","In Python, # convert to meters is a comment next to a calculation.",search,cite second,0,-1.0
+What are we talking about when we say inheritance?,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,5,5.0
+What are we talking about when we say inheritance?,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,5,5.0
+What are we talking about when we say inheritance?,"For example, a Dog class inherits the sleep method from Animal.",Inheritance lets a class reuse behavior from a parent class.,search,cite second,5,4.0
+What are we talking about when we say inheritance?,"For example, a Dog class inherits the sleep method from Animal.",Comments are notes in source code that the interpreter ignores.,search,cite first,1,0.0
+What would inheritance look like in a program?,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,1,1.0
+What would inheritance look like in a program?,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,1,1.0
+What would inheritance look like in a program?,"For example, a Dog class inherits the sleep method from Animal.",Inheritance lets a class reuse behavior from a parent class.,search,cite second,1,0.0
+What would inheritance look like in a program?,"For example, a Dog class inherits the sleep method from Animal.","In Python, # convert to meters is a comment next to a calculation.",search,cite first,5,4.0
+I need a short definition of inheritance.,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,5,5.0
+I need a short definition of inheritance.,Inheritance lets a class reuse behavior from a parent class.,,cite first,cite first,5,5.0
+I need a short definition of inheritance.,"For example, a Dog class inherits the sleep method from Animal.",Inheritance lets a class reuse behavior from a parent class.,search,cite second,5,4.0
+I need a short definition of inheritance.,"For example, a Dog class inherits the sleep method from Animal.",Comments are notes in source code that the interpreter ignores.,search,cite first,1,0.0
+Demonstrate inheritance for me.,Inheritance lets a class reuse behavior from a parent class.,"For example, a Dog class inherits the sleep method from Animal.",search,cite first,1,0.0
+Demonstrate inheritance for me.,Inheritance lets a class reuse behavior from a parent class.,"In Python, # convert to meters is a comment next to a calculation.",search,cite first,1,0.0
+Demonstrate inheritance for me.,"For example, a Dog class inherits the sleep method from Animal.",Inheritance lets a class reuse behavior from a parent class.,search,cite second,1,0.0
+Demonstrate inheritance for me.,"For example, a Dog class inherits the sleep method from Animal.","In Python, # convert to meters is a comment next to a calculation.",search,cite second,0,-1.0
+Tell me the meaning of comments.,Comments are notes in source code that the interpreter ignores.,"In Python, # convert to meters is a comment next to a calculation.",search,cite first,5,4.0
+Tell me the meaning of comments.,Comments are notes in source code that the interpreter ignores.,A loop repeats a block of instructions.,search,cite first,5,4.0
+Tell me the meaning of comments.,"In Python, # convert to meters is a comment next to a calculation.",Comments are notes in source code that the interpreter ignores.,search,cite second,5,4.0
+Tell me the meaning of comments.,"In Python, # convert to meters is a comment next to a calculation.",A loop repeats a block of instructions.,search,cite second,0,-1.0
+Show me a practical example of comments.,Comments are notes in source code that the interpreter ignores.,"In Python, # convert to meters is a comment next to a calculation.",search,cite second,5,4.0
+Show me a practical example of comments.,Comments are notes in source code that the interpreter ignores.,"For example, a loop can print 7 three times.",search,cite second,0,-1.0
+Show me a practical example of comments.,"In Python, # convert to meters is a comment next to a calculation.",Comments are notes in source code that the interpreter ignores.,search,cite first,5,4.0
+Show me a practical example of comments.,"In Python, # convert to meters is a comment next to a calculation.","For example, a loop can print 7 three times.",search,cite first,5,4.0
+What are we talking about when we say comments?,Comments are notes in source code that the interpreter ignores.,"In Python, # convert to meters is a comment next to a calculation.",search,cite first,5,4.0
+What are we talking about when we say comments?,Comments are notes in source code that the interpreter ignores.,A loop repeats a block of instructions.,search,cite first,5,4.0
+What are we talking about when we say comments?,"In Python, # convert to meters is a comment next to a calculation.",Comments are notes in source code that the interpreter ignores.,search,cite second,5,4.0
+What are we talking about when we say comments?,"In Python, # convert to meters is a comment next to a calculation.",A loop repeats a block of instructions.,search,cite first,1,0.0
+What would comments look like in a program?,Comments are notes in source code that the interpreter ignores.,,cite first,cite first,1,1.0
+What would comments look like in a program?,Comments are notes in source code that the interpreter ignores.,,cite first,cite first,1,1.0
+What would comments look like in a program?,"In Python, # convert to meters is a comment next to a calculation.",Comments are notes in source code that the interpreter ignores.,search,cite second,1,0.0
+What would comments look like in a program?,"In Python, # convert to meters is a comment next to a calculation.","For example, a loop can print 7 three times.",search,cite first,5,4.0
+I need a short definition of comments.,Comments are notes in source code that the interpreter ignores.,"In Python, # convert to meters is a comment next to a calculation.",search,cite first,5,4.0
+I need a short definition of comments.,Comments are notes in source code that the interpreter ignores.,A loop repeats a block of instructions.,search,cite first,5,4.0
+I need a short definition of comments.,"In Python, # convert to meters is a comment next to a calculation.",Comments are notes in source code that the interpreter ignores.,search,cite second,5,4.0
+I need a short definition of comments.,"In Python, # convert to meters is a comment next to a calculation.",A loop repeats a block of instructions.,search,cite second,0,-1.0
+Demonstrate comments for me.,Comments are notes in source code that the interpreter ignores.,"In Python, # convert to meters is a comment next to a calculation.",search,cite second,5,4.0
+Demonstrate comments for me.,Comments are notes in source code that the interpreter ignores.,"For example, a loop can print 7 three times.",search,cite second,0,-1.0
+Demonstrate comments for me.,"In Python, # convert to meters is a comment next to a calculation.",Comments are notes in source code that the interpreter ignores.,search,cite first,5,4.0
+Demonstrate comments for me.,"In Python, # convert to meters is a comment next to a calculation.","For example, a loop can print 7 three times.",search,cite first,5,4.0

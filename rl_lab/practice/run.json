@@ -1,0 +1,57 @@
+{
+  "model": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+  "revision": "c9a2bfebc254878aee8c3aca9e6844d5bbb102d1",
+  "steps": 80,
+  "selected_step": 70,
+  "practice_steps": 40,
+  "search_cost": 1,
+  "seed": 42,
+  "threshold": 0.4495546221733093,
+  "history": [
+    {
+      "step": 1,
+      "sampled_train_return": 1.728515625,
+      "validation_return": 2.625
+    },
+    {
+      "step": 10,
+      "sampled_train_return": 2.693359375,
+      "validation_return": 2.59375
+    },
+    {
+      "step": 20,
+      "sampled_train_return": 2.869140625,
+      "validation_return": 2.65625
+    },
+    {
+      "step": 30,
+      "sampled_train_return": 2.9140625,
+      "validation_return": 2.671875
+    },
+    {
+      "step": 40,
+      "sampled_train_return": 2.9375,
+      "validation_return": 2.703125
+    },
+    {
+      "step": 50,
+      "sampled_train_return": 3.328125,
+      "validation_return": 2.625
+    },
+    {
+      "step": 60,
+      "sampled_train_return": 3.35546875,
+      "validation_return": 2.546875
+    },
+    {
+      "step": 70,
+      "sampled_train_return": 3.365234375,
+      "validation_return": 2.875
+    },
+    {
+      "step": 80,
+      "sampled_train_return": 3.416015625,
+      "validation_return": 2.84375
+    }
+  ]
+}

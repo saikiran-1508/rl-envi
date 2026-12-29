@@ -1,0 +1,29 @@
+{
+  "always_cite_first": {
+    "episodes": 192,
+    "mean_return": 3.0,
+    "full_answers": 0.5,
+    "unrelated": 0,
+    "searches": 0.0,
+    "unnecessary_searches": 0,
+    "missed_searches": 96
+  },
+  "pretrained": {
+    "episodes": 192,
+    "mean_return": 2.4427083333333335,
+    "full_answers": 0.5,
+    "unrelated": 3,
+    "searches": 0.5416666666666666,
+    "unnecessary_searches": 56,
+    "missed_searches": 48
+  },
+  "fine_tuned": {
+    "episodes": 192,
+    "mean_return": 2.484375,
+    "full_answers": 0.5677083333333334,
+    "unrelated": 21,
+    "searches": 0.6770833333333334,
+    "unnecessary_searches": 50,
+    "missed_searches": 16
+  }
+}
