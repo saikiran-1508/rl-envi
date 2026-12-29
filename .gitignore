@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.uv-cache/
+.uv-python/
+.DS_Store
+Thumbs.db
+rl_lab/new_run/
+rl_lab/new_practice/
+rl_lab/my_practice/
+rl_lab/cost3/
+model.safetensors
