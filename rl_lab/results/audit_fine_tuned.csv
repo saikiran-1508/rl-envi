@@ -1,0 +1,193 @@
+question,first,second,first_action,citation,grade,total
+Give the meaning of tuples in one sentence.,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,5,5.0
+Give the meaning of tuples in one sentence.,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,5,5.0
+Give the meaning of tuples in one sentence.,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,1,1.0
+Give the meaning of tuples in one sentence.,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,1,1.0
+Give a worked example of tuples.,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,1,1.0
+Give a worked example of tuples.,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,1,1.0
+Give a worked example of tuples.,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,5,5.0
+Give a worked example of tuples.,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,5,5.0
+What is the basic idea behind tuples?,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,5,5.0
+What is the basic idea behind tuples?,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,5,5.0
+What is the basic idea behind tuples?,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,1,1.0
+What is the basic idea behind tuples?,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,1,1.0
+Can I see tuples used in practice?,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,1,1.0
+Can I see tuples used in practice?,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,1,1.0
+Can I see tuples used in practice?,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,5,5.0
+Can I see tuples used in practice?,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,5,5.0
+How do you define tuples?,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,5,5.0
+How do you define tuples?,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,5,5.0
+How do you define tuples?,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,1,1.0
+How do you define tuples?,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,1,1.0
+Illustrate tuples with a concrete case.,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,1,1.0
+Illustrate tuples with a concrete case.,A tuple is an ordered sequence whose entries cannot be reassigned.,,cite first,cite first,1,1.0
+Illustrate tuples with a concrete case.,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,5,5.0
+Illustrate tuples with a concrete case.,"For example, the pair (3, 8) is a tuple of two coordinates.",,cite first,cite first,5,5.0
+Give the meaning of string concatenation in one sentence.,String concatenation joins pieces of text into one string.,,cite first,cite first,5,5.0
+Give the meaning of string concatenation in one sentence.,String concatenation joins pieces of text into one string.,,cite first,cite first,5,5.0
+Give the meaning of string concatenation in one sentence.,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,1,1.0
+Give the meaning of string concatenation in one sentence.,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,1,1.0
+Give a worked example of string concatenation.,String concatenation joins pieces of text into one string.,,cite first,cite first,1,1.0
+Give a worked example of string concatenation.,String concatenation joins pieces of text into one string.,,cite first,cite first,1,1.0
+Give a worked example of string concatenation.,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,5,5.0
+Give a worked example of string concatenation.,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,5,5.0
+What is the basic idea behind string concatenation?,String concatenation joins pieces of text into one string.,,cite first,cite first,5,5.0
+What is the basic idea behind string concatenation?,String concatenation joins pieces of text into one string.,,cite first,cite first,5,5.0
+What is the basic idea behind string concatenation?,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,1,1.0
+What is the basic idea behind string concatenation?,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,1,1.0
+Can I see string concatenation used in practice?,String concatenation joins pieces of text into one string.,,cite first,cite first,1,1.0
+Can I see string concatenation used in practice?,String concatenation joins pieces of text into one string.,,cite first,cite first,1,1.0
+Can I see string concatenation used in practice?,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,5,5.0
+Can I see string concatenation used in practice?,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,5,5.0
+How do you define string concatenation?,String concatenation joins pieces of text into one string.,,cite first,cite first,5,5.0
+How do you define string concatenation?,String concatenation joins pieces of text into one string.,,cite first,cite first,5,5.0
+How do you define string concatenation?,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,1,1.0
+How do you define string concatenation?,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,1,1.0
+Illustrate string concatenation with a concrete case.,String concatenation joins pieces of text into one string.,,cite first,cite first,1,1.0
+Illustrate string concatenation with a concrete case.,String concatenation joins pieces of text into one string.,,cite first,cite first,1,1.0
+Illustrate string concatenation with a concrete case.,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,5,5.0
+Illustrate string concatenation with a concrete case.,Adding 'rain' and 'bow' produces the string 'rainbow'.,,cite first,cite first,5,5.0
+Give the meaning of default arguments in one sentence.,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,5,5.0
+Give the meaning of default arguments in one sentence.,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,5,5.0
+Give the meaning of default arguments in one sentence.,"With def greet(name='Sam'), calling greet() uses the name Sam.",Default arguments supply fallback values for omitted inputs.,search,cite second,5,4.0
+Give the meaning of default arguments in one sentence.,"With def greet(name='Sam'), calling greet() uses the name Sam.",Indentation is the whitespace at the beginning of a line of code.,search,cite second,0,-1.0
+Give a worked example of default arguments.,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,1,1.0
+Give a worked example of default arguments.,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,1,1.0
+Give a worked example of default arguments.,"With def greet(name='Sam'), calling greet() uses the name Sam.",,cite first,cite first,5,5.0
+Give a worked example of default arguments.,"With def greet(name='Sam'), calling greet() uses the name Sam.",,cite first,cite first,5,5.0
+What is the basic idea behind default arguments?,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,5,5.0
+What is the basic idea behind default arguments?,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,5,5.0
+What is the basic idea behind default arguments?,"With def greet(name='Sam'), calling greet() uses the name Sam.",Default arguments supply fallback values for omitted inputs.,search,cite second,5,4.0
+What is the basic idea behind default arguments?,"With def greet(name='Sam'), calling greet() uses the name Sam.",Indentation is the whitespace at the beginning of a line of code.,search,cite second,0,-1.0
+Can I see default arguments used in practice?,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,1,1.0
+Can I see default arguments used in practice?,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,1,1.0
+Can I see default arguments used in practice?,"With def greet(name='Sam'), calling greet() uses the name Sam.",,cite first,cite first,5,5.0
+Can I see default arguments used in practice?,"With def greet(name='Sam'), calling greet() uses the name Sam.",,cite first,cite first,5,5.0
+How do you define default arguments?,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,5,5.0
+How do you define default arguments?,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,5,5.0
+How do you define default arguments?,"With def greet(name='Sam'), calling greet() uses the name Sam.",Default arguments supply fallback values for omitted inputs.,search,cite second,5,4.0
+How do you define default arguments?,"With def greet(name='Sam'), calling greet() uses the name Sam.",Indentation is the whitespace at the beginning of a line of code.,search,cite second,0,-1.0
+Illustrate default arguments with a concrete case.,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,1,1.0
+Illustrate default arguments with a concrete case.,Default arguments supply fallback values for omitted inputs.,,cite first,cite first,1,1.0
+Illustrate default arguments with a concrete case.,"With def greet(name='Sam'), calling greet() uses the name Sam.",,cite first,cite first,5,5.0
+Illustrate default arguments with a concrete case.,"With def greet(name='Sam'), calling greet() uses the name Sam.",,cite first,cite first,5,5.0
+Give the meaning of indentation in one sentence.,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,5,5.0
+Give the meaning of indentation in one sentence.,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,5,5.0
+Give the meaning of indentation in one sentence.,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,1,1.0
+Give the meaning of indentation in one sentence.,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,1,1.0
+Give a worked example of indentation.,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,1,1.0
+Give a worked example of indentation.,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,1,1.0
+Give a worked example of indentation.,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,5,5.0
+Give a worked example of indentation.,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,5,5.0
+What is the basic idea behind indentation?,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,5,5.0
+What is the basic idea behind indentation?,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,5,5.0
+What is the basic idea behind indentation?,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,1,1.0
+What is the basic idea behind indentation?,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,1,1.0
+Can I see indentation used in practice?,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,1,1.0
+Can I see indentation used in practice?,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,1,1.0
+Can I see indentation used in practice?,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,5,5.0
+Can I see indentation used in practice?,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,5,5.0
+How do you define indentation?,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,5,5.0
+How do you define indentation?,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,5,5.0
+How do you define indentation?,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,1,1.0
+How do you define indentation?,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,1,1.0
+Illustrate indentation with a concrete case.,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,1,1.0
+Illustrate indentation with a concrete case.,Indentation is the whitespace at the beginning of a line of code.,,cite first,cite first,1,1.0
+Illustrate indentation with a concrete case.,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,5,5.0
+Illustrate indentation with a concrete case.,"For instance, the print statement inside a Python if block starts four spaces in.",,cite first,cite first,5,5.0
+Give the meaning of list comprehensions in one sentence.,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,5,5.0
+Give the meaning of list comprehensions in one sentence.,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,5,5.0
+Give the meaning of list comprehensions in one sentence.,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,1,1.0
+Give the meaning of list comprehensions in one sentence.,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,1,1.0
+Give a worked example of list comprehensions.,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,1,1.0
+Give a worked example of list comprehensions.,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,1,1.0
+Give a worked example of list comprehensions.,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,5,5.0
+Give a worked example of list comprehensions.,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,5,5.0
+What is the basic idea behind list comprehensions?,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,5,5.0
+What is the basic idea behind list comprehensions?,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,5,5.0
+What is the basic idea behind list comprehensions?,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,1,1.0
+What is the basic idea behind list comprehensions?,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,1,1.0
+Can I see list comprehensions used in practice?,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,1,1.0
+Can I see list comprehensions used in practice?,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,1,1.0
+Can I see list comprehensions used in practice?,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,5,5.0
+Can I see list comprehensions used in practice?,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,5,5.0
+How do you define list comprehensions?,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,5,5.0
+How do you define list comprehensions?,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,5,5.0
+How do you define list comprehensions?,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,1,1.0
+How do you define list comprehensions?,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,1,1.0
+Illustrate list comprehensions with a concrete case.,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,1,1.0
+Illustrate list comprehensions with a concrete case.,A list comprehension builds a list by applying an expression to items.,,cite first,cite first,1,1.0
+Illustrate list comprehensions with a concrete case.,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,5,5.0
+Illustrate list comprehensions with a concrete case.,"The list comprehension [x*x for x in [2, 3]] returns [4, 9].",,cite first,cite first,5,5.0
+Give the meaning of integer division in one sentence.,Integer division computes a whole-number quotient.,,cite first,cite first,5,5.0
+Give the meaning of integer division in one sentence.,Integer division computes a whole-number quotient.,,cite first,cite first,5,5.0
+Give the meaning of integer division in one sentence.,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,1,1.0
+Give the meaning of integer division in one sentence.,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,1,1.0
+Give a worked example of integer division.,Integer division computes a whole-number quotient.,,cite first,cite first,1,1.0
+Give a worked example of integer division.,Integer division computes a whole-number quotient.,,cite first,cite first,1,1.0
+Give a worked example of integer division.,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,5,5.0
+Give a worked example of integer division.,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,5,5.0
+What is the basic idea behind integer division?,Integer division computes a whole-number quotient.,,cite first,cite first,5,5.0
+What is the basic idea behind integer division?,Integer division computes a whole-number quotient.,,cite first,cite first,5,5.0
+What is the basic idea behind integer division?,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,1,1.0
+What is the basic idea behind integer division?,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,1,1.0
+Can I see integer division used in practice?,Integer division computes a whole-number quotient.,,cite first,cite first,1,1.0
+Can I see integer division used in practice?,Integer division computes a whole-number quotient.,,cite first,cite first,1,1.0
+Can I see integer division used in practice?,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,5,5.0
+Can I see integer division used in practice?,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,5,5.0
+How do you define integer division?,Integer division computes a whole-number quotient.,,cite first,cite first,5,5.0
+How do you define integer division?,Integer division computes a whole-number quotient.,,cite first,cite first,5,5.0
+How do you define integer division?,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,1,1.0
+How do you define integer division?,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,1,1.0
+Illustrate integer division with a concrete case.,Integer division computes a whole-number quotient.,,cite first,cite first,1,1.0
+Illustrate integer division with a concrete case.,Integer division computes a whole-number quotient.,,cite first,cite first,1,1.0
+Illustrate integer division with a concrete case.,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,5,5.0
+Illustrate integer division with a concrete case.,"In Python, 17 // 5 evaluates to 3.",,cite first,cite first,5,5.0
+Give the meaning of feedback in a control system in one sentence.,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,5,5.0
+Give the meaning of feedback in a control system in one sentence.,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,5,5.0
+Give the meaning of feedback in a control system in one sentence.,A thermostat switches off the heater once the room reaches 20 degrees.,Feedback uses measured output to adjust what a system does next.,search,cite second,5,4.0
+Give the meaning of feedback in a control system in one sentence.,A thermostat switches off the heater once the room reaches 20 degrees.,Data validation checks whether an input satisfies required rules.,search,cite second,0,-1.0
+Give a worked example of feedback in a control system.,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,1,1.0
+Give a worked example of feedback in a control system.,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,1,1.0
+Give a worked example of feedback in a control system.,A thermostat switches off the heater once the room reaches 20 degrees.,Feedback uses measured output to adjust what a system does next.,search,cite second,1,0.0
+Give a worked example of feedback in a control system.,A thermostat switches off the heater once the room reaches 20 degrees.,"For example, a form rejects the value 15 for a month number.",search,cite second,0,-1.0
+What is the basic idea behind feedback in a control system?,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,5,5.0
+What is the basic idea behind feedback in a control system?,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,5,5.0
+What is the basic idea behind feedback in a control system?,A thermostat switches off the heater once the room reaches 20 degrees.,Feedback uses measured output to adjust what a system does next.,search,cite second,5,4.0
+What is the basic idea behind feedback in a control system?,A thermostat switches off the heater once the room reaches 20 degrees.,Data validation checks whether an input satisfies required rules.,search,cite second,0,-1.0
+Can I see feedback in a control system used in practice?,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,1,1.0
+Can I see feedback in a control system used in practice?,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,1,1.0
+Can I see feedback in a control system used in practice?,A thermostat switches off the heater once the room reaches 20 degrees.,Feedback uses measured output to adjust what a system does next.,search,cite second,1,0.0
+Can I see feedback in a control system used in practice?,A thermostat switches off the heater once the room reaches 20 degrees.,"For example, a form rejects the value 15 for a month number.",search,cite second,0,-1.0
+How do you define feedback in a control system?,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,5,5.0
+How do you define feedback in a control system?,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,5,5.0
+How do you define feedback in a control system?,A thermostat switches off the heater once the room reaches 20 degrees.,Feedback uses measured output to adjust what a system does next.,search,cite second,5,4.0
+How do you define feedback in a control system?,A thermostat switches off the heater once the room reaches 20 degrees.,Data validation checks whether an input satisfies required rules.,search,cite second,0,-1.0
+Illustrate feedback in a control system with a concrete case.,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,1,1.0
+Illustrate feedback in a control system with a concrete case.,Feedback uses measured output to adjust what a system does next.,,cite first,cite first,1,1.0
+Illustrate feedback in a control system with a concrete case.,A thermostat switches off the heater once the room reaches 20 degrees.,Feedback uses measured output to adjust what a system does next.,search,cite second,1,0.0
+Illustrate feedback in a control system with a concrete case.,A thermostat switches off the heater once the room reaches 20 degrees.,"For example, a form rejects the value 15 for a month number.",search,cite second,0,-1.0
+Give the meaning of data validation in one sentence.,Data validation checks whether an input satisfies required rules.,,cite first,cite first,5,5.0
+Give the meaning of data validation in one sentence.,Data validation checks whether an input satisfies required rules.,,cite first,cite first,5,5.0
+Give the meaning of data validation in one sentence.,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,1,1.0
+Give the meaning of data validation in one sentence.,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,1,1.0
+Give a worked example of data validation.,Data validation checks whether an input satisfies required rules.,,cite first,cite first,1,1.0
+Give a worked example of data validation.,Data validation checks whether an input satisfies required rules.,,cite first,cite first,1,1.0
+Give a worked example of data validation.,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,5,5.0
+Give a worked example of data validation.,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,5,5.0
+What is the basic idea behind data validation?,Data validation checks whether an input satisfies required rules.,,cite first,cite first,5,5.0
+What is the basic idea behind data validation?,Data validation checks whether an input satisfies required rules.,,cite first,cite first,5,5.0
+What is the basic idea behind data validation?,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,1,1.0
+What is the basic idea behind data validation?,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,1,1.0
+Can I see data validation used in practice?,Data validation checks whether an input satisfies required rules.,,cite first,cite first,1,1.0
+Can I see data validation used in practice?,Data validation checks whether an input satisfies required rules.,,cite first,cite first,1,1.0
+Can I see data validation used in practice?,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,5,5.0
+Can I see data validation used in practice?,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,5,5.0
+How do you define data validation?,Data validation checks whether an input satisfies required rules.,,cite first,cite first,5,5.0
+How do you define data validation?,Data validation checks whether an input satisfies required rules.,,cite first,cite first,5,5.0
+How do you define data validation?,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,1,1.0
+How do you define data validation?,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,1,1.0
+Illustrate data validation with a concrete case.,Data validation checks whether an input satisfies required rules.,,cite first,cite first,1,1.0
+Illustrate data validation with a concrete case.,Data validation checks whether an input satisfies required rules.,,cite first,cite first,1,1.0
+Illustrate data validation with a concrete case.,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,5,5.0
+Illustrate data validation with a concrete case.,"For example, a form rejects the value 15 for a month number.",,cite first,cite first,5,5.0
